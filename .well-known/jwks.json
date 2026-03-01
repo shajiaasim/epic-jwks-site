@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "n": "7rT998WSv7F0tn3xzoLRqrPlP0LGugVBcoHGaqhaD9OjhD1GFoiZH5GIbWaHtwaJgSczOrH21vHYPUQiPPBt7BTwqA4Zo4V7jr7XQ8XkAmLVlBEzzY6mSZpsYKCG-qL7zP0h7RIdFD9qxowe3IpD7-EcnqxFHR-y67-7bCEfGzScgHblSuejeo44L_8oRB1bqTom78Rz6MOdcRBivfHBQJXlWh6rj6efnewaMfbHMmIq5D6WabI-OYsekInsHemUk9NbIQBlRvFe-uonQA98__UtAGVje5lbqojugJZa8oX2E_zbNvly6RznEiaO4i4u3foUkvSb43qxrNV9UItDJQ",
+      "e": "AQAB",
+      "use": "sig",
+      "alg": "RS256",
+      "kid": "gmlos-key-1"
+    }
+  ]
+}
